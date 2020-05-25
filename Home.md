@@ -16,3 +16,5 @@
 *  **Using Python3 Custom Consumer Group Metric:** [apache-kafka-consumer-group-metric-collector](https://github.com/116davinder/apache-kafka-consumer-group-metric-collector)
 ##  Logging:
 * **Using Splunk:** [Splunk-Config.md](https://github.com/116davinder/kafka-cluster-ansible/blob/master/Splunk-Config.md)
+##  Backup & Restore:
+* **[apache-kafka-backup-and-restore](https://github.com/116davinder/apache-kafka-backup-and-restore)**
