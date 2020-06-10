@@ -12,7 +12,7 @@
 
 ### Monitoring for Kafka, Mirror Maker, and Kafka Consumer Group
 *  **Using NewRelic:** [kafka-newrelic-jmx-integration](https://github.com/116davinder/kafka-newrelic-jmx-integration)
-*  **Using Python3 Custom JMX:** [apache-kafka-jmx-collector](https://github.com/116davinder/apache-kafka-jmx-collector)
+*  **Using Python3 Custom JMX:** [apache-kafka-metric-collector](https://github.com/116davinder/apache-kafka-metric-collector)
 *  **Using Python3 Custom Consumer Group Metric:** [apache-kafka-consumer-group-metric-collector](https://github.com/116davinder/apache-kafka-consumer-group-metric-collector)
 ##  Logging:
 * **Using Splunk:** [Splunk-Config.md](https://github.com/116davinder/kafka-cluster-ansible/blob/master/Splunk-Config.md)
