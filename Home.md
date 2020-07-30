@@ -1,8 +1,10 @@
 ## Apache Zookeeper
+### Cloud Infra Setup: [zookeeper-Terraform](https://github.com/116davinder/zookeeper-cluster-ansible/tree/master/terraform)
 ### Installation: [zookeeper-cluster-ansible](https://github.com/116davinder/zookeeper-cluster-ansible)
 ## Monitoring:
 * **Using Python3:** [Zooki](https://github.com/116davinder/zooki)
 ## Apache Kafka
+### Cloud Infra Setup: [Kafka-Terraform](https://github.com/116davinder/kafka-cluster-ansible/tree/master/terraform)
 ### Installation: [kafka-cluster-ansible](https://github.com/116davinder/kafka-cluster-ansible)
 ## Management: 
 * **Yahoo Kafka Manager/CMAK**: [kafka-manager.md](https://github.com/116davinder/kafka-cluster-ansible/blob/master/kafka-manager.md)
